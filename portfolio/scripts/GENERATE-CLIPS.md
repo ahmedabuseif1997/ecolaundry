@@ -3,7 +3,7 @@
 Blocked at build time by credits: **Seedance 2.0, std, 1080p, 16:9, 8s,
 no audio = 72 credits/clip (216 total; fast/720p = 28/clip, 84 total)**
 against a balance of 10 credits on the free plan. Top up, then generate
-with the prompts below — passing Ahmed's photo as `image_references` on
+with the prompts below — passing Hossam's photo as `image_references` on
 EVERY clip so the face stays consistent.
 
 Settings for all three: model `seedance_2_0`, mode `std`, 1080p, 16:9,

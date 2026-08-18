@@ -1,4 +1,4 @@
-# AHMED ABOUSEIF — cinematic scroll portfolio
+# HOSSAM FAWZY — cinematic scroll portfolio
 
 Award-style one-pager: pinned scroll stages, a 360° hero orbit scrubbed
 by scroll on a `<canvas>`, kinetic condensed typography, count-up stats,
