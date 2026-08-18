@@ -1,5 +1,5 @@
 ---
-name: cinematic-idea-redesign
+name: redesign
 description: Turn a user's idea or existing website/landing page into an original cinematic, premium 3D-scroll experience in a Swedish modern (Scandinavian) design language — scroll-scrubbed motion, layered depth, parallax, pinned moments, a progress HUD, clean minimal typography, and natural muted palettes — while preserving all real content, data, features, routes, and functionality unchanged. Use whenever the user wants a "cinematic," "3D scroll," "immersive scroll," "scrollytelling," or "premium redesign" of a landing page, marketing site, product page, or raw idea, or asks to make an existing site "feel more premium/cinematic" without changing what it does. Trigger even from a bare concept description, or phrases like "redesign this like a movie," "make scrolling feel like a journey," or "give this site more wow factor without changing the content." Skip for backend/API work, content rewrites, or requests to keep the current visual design or use a non-Scandinavian aesthetic.
 ---
 
